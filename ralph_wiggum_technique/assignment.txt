@@ -1,0 +1,33 @@
+# Rainbow Snake Game - Detailed Implementation Tasks
+# Each task should create or modify files in the snake_game folder
+
+Snake-01: Create snake_game folder with index.html containing HTML5 canvas element 800x600 pixels and basic page structure
+Snake-02: Create snake_game/styles/main.css with green background color for body and canvas centering styles
+Snake-03: Create snake_game/scripts/config.js with game constants - grid size 20px, canvas width 800, height 600, initial snake speed 150ms
+Snake-04: Create snake_game/scripts/snake.js with Snake class - properties for body segments array, direction, and rainbow color index
+Snake-05: Add rainbow color generation function in snake.js - cycle through red orange yellow green blue indigo violet
+Snake-06: Add snake movement logic in snake.js - move head in current direction and shift body segments to follow
+Snake-07: Add snake growth logic in snake.js - when eating food add new segment at tail position
+Snake-08: Add snake self-collision detection in snake.js - check if head position matches any body segment position
+Snake-09: Create snake_game/scripts/food.js with Food class - red apple emoji or red circle, random spawn position on grid
+Snake-10: Add food spawn logic in food.js - generate random grid position that does not overlap with snake body
+Snake-11: Create snake_game/scripts/renderer.js with draw functions for canvas clearing and grid rendering
+Snake-12: Add snake drawing function in renderer.js - draw each segment with its rainbow color, animate color shift each frame
+Snake-13: Add food drawing function in renderer.js - draw red apple at food grid position
+Snake-14: Add score display drawing in renderer.js - show current score in top left corner white text
+Snake-15: Add game over screen in renderer.js - display Game Over text and final score centered on canvas
+Snake-16: Create snake_game/scripts/input.js with keyboard event listeners for arrow keys and WASD controls
+Snake-17: Add direction change logic in input.js - prevent 180 degree turns that would cause instant self collision
+Snake-18: Create snake_game/scripts/game.js with main Game class - initialize snake food and game state variables
+Snake-19: Add game loop in game.js - update snake position, check collisions, redraw canvas at configured speed
+Snake-20: Add collision detection in game.js - check wall collision and trigger game over
+Snake-21: Add food eating detection in game.js - check if snake head position equals food position
+Snake-22: Add score tracking in game.js - increment score when food eaten and increase snake speed slightly
+Snake-23: Add game restart functionality in game.js - reset snake food score and speed when pressing R key after game over
+Snake-24: Add rainbow color animation in game.js - shift all segment colors by one index each few frames for flowing effect
+Snake-25: Update index.html to load all script files in correct order - config then snake food renderer input then game
+Snake-26: Add game initialization in index.html - create Game instance and start game loop when page loads
+Snake-27: Add game pause toggle with spacebar - stop and resume game loop while showing paused text
+Snake-28: Add high score tracking using localStorage - save and display best score across sessions
+Snake-29: Create snake_game/snake_game_developer_guide.md documenting all files and how the game works
+Snake-30: Final polish - ensure rainbow colors flow smoothly along snake body from head to tail

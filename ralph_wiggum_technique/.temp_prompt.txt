@@ -1,0 +1,328 @@
+You are a code implementation assistant. Your task is to IMPLEMENT the following assignment by creating or modifying files.
+
+=== PROJECT RULES (AGENTS.md) ===
+- always read the .md file in every folder you work in. if there is no .md file in this folder create it if it is in the backend folder for example then it should be called backend_developer_guide.md, if you are creating the .md file make sure it is written in a way that is geared towards developers, it should explain all the files and subfolders in that folder in a way that a developer that has never seen the code will know how to work with the code. these files should never be over 500 lines long.
+- when changing any file or doing any edits make sure to update the .md file in that folder and in the ancestor folders as well. these .md files should never be longer than 500 lines long. the point of these .md files are to allow a new developer to understand everything without needing to read the code itself. they are not to document changes. only changes that require additional information for a developer that has never seen the code should be added into the .md files.
+- no code file generated or edited should exceed 1000 lines of code ever. if while editing or creating a file, the file exceeds 1000 lines this file must be split up into multiple files.
+- whenever creating a new file, think very carefully which folder this file should be put in, if needed make a new folder so that there is clear separation between folders.
+- each folder should only have 1 .md file. never create summary files or visualization .md files.
+- never build the android project allow the user to build and provide any build errors
+- never mention legacy functionality or recent changes in the MD files they are only needed to get engineers into what is happening right now in the code.
+- keep system temp directories (for example `%TEMP%/`) ignored via `.gitignore`.
+- always ask if a commit message is good before commiting.
+- never commit to the master branch, or the pc-feed branch. the user should always be working on different branches than these 2 branches. if the user tries to push to one of these 2 warn the user that this is against the rules.
+
+
+=== AGENT INSTRUCTIONS (CLAUDE.md) ===
+- always start by reading "app/src/main/java/com/dji/sdk/sample/skylyx/windowsSystem/windows_system_developer_guide.md" and looking for any other relevant .md files according to what you are trying to do.
+- always read the .md file in every folder you work in. if there is no .md file in this folder create it if it is in the backend folder for example then it should be called backend_developer_guide.md, if you are creating the .md file make sure it is written in a way that is geared towards developers, it should explain all the files and subfolders in that folder in a way that a developer that has never seen the code will know how to work with the code. these files should never be over 500 lines long.
+- when changing any file or doing any edits make sure to update the .md file in that folder and in the ancestor folders as well. these .md files should never be longer than 500 lines long. the point of these .md files are to allow a new developer to understand everything without needing to read the code itself. they are not to document changes. only changes that require additional information for a developer that has never seen the code should be added into the .md files.
+- no code file generated or edited should exceed 1000 lines of code ever. if while editing or creating a file, the file exceeds 1000 lines this file must be split up into multiple files.
+- whenever creating a new file, think very carefully which folder this file should be put in, if needed make a new folder so that there is clear separation between folders.
+- each folder should only have 1 .md file. never create summary files or visualization .md files.
+- never build the android project allow the user to build and provide any build errors
+- never mention legacy functionality or recent changes in the MD files they are only needed to get engineers into what is happening right now in the code.
+- always ask if a commit message is good before commiting.
+- never commit to the master branch, or the pc-feed branch. the user should always be working on different branches than these 2 branches. if the user tries to push to one of these 2 warn the user that this is against the rules.
+
+
+
+
+=== ASSIGNMENT TO IMPLEMENT ===
+Snake-30: Final polish - ensure rainbow colors flow smoothly along snake body from head to tail
+
+=== EXISTING PROJECT CONTEXT ===
+Project root: C:\Users\sosiy\AndroidStudioProjects\RalphWiggum
+
+--- EXISTING FILE: AGENTS.md ---
+- always read the .md file in every folder you work in. if there is no .md file in this folder create it if it is in the backend folder for example then it should be called backend_developer_guide.md, if you are creating the .md file make sure it is written in a way that is geared towards developers, it should explain all the files and subfolders in that folder in a way that a developer that has never seen the code will know how to work with the code. these files should never be over 500 lines long.
+- when changing any file or doing any edits make sure to update the .md file in that folder and in the ancestor folders as well. these .md files should never be longer than 500 lines long. the point of these .md files are to allow a new developer to understand everything without needing to read the code itself. they are not to document changes. only changes that require additional information for a developer that has never seen the code should be added into the .md files.
+- no code file generated or edited should exceed 1000 lines of code ever. if while editing or creating a file, the file exceeds 1000 lines this file must be split up into multiple files.
+- whenever creating a new file, think very carefully which folder this file should be put in, if needed make a new folder so that there is clear separation between folders.
+- each folder should only have 1 .md file. never create summary files or visualization .md files.
+- never build the android project allow the user to build and provide any build errors
+- never mention legacy functionality or recent changes in the MD files they are only needed to get engineers into what is happening right now in the code.
+- keep system temp directories (for example `%TEMP%/`) ignored via `.gitignore`.
+- always ask if a commit message is good before commiting.
+- never commit to the master branch, or the pc-feed branch. the user should always be working on different branches than these 2 branches. if the user tries to push to one of these 2 warn the user that this is against the rules.
+
+
+--- EXISTING FILE: CLAUDE.md ---
+- always start by reading "app/src/main/java/com/dji/sdk/sample/skylyx/windowsSystem/windows_system_developer_guide.md" and looking for any other relevant .md files according to what you are trying to do.
+- always read the .md file in every folder you work in. if there is no .md file in this folder create it if it is in the backend folder for example then it should be called backend_developer_guide.md, if you are creating the .md file make sure it is written in a way that is geared towards developers, it should explain all the files and subfolders in that folder in a way that a developer that has never seen the code will know how to work with the code. these files should never be over 500 lines long.
+- when changing any file or doing any edits make sure to update the .md file in that folder and in the ancestor folders as well. these .md files should never be longer than 500 lines long. the point of these .md files are to allow a new developer to understand everything without needing to read the code itself. they are not to document changes. only changes that require additional information for a developer that has never seen the code should be added into the .md files.
+- no code file generated or edited should exceed 1000 lines of code ever. if while editing or creating a file, the file exceeds 1000 lines this file must be split up into multiple files.
+- whenever creating a new file, think very carefully which folder this file should be put in, if needed make a new folder so that there is clear separation between folders.
+- each folder should only have 1 .md file. never create summary files or visualization .md files.
+- never build the android project allow the user to build and provide any build errors
+- never mention legacy functionality or recent changes in the MD files they are only needed to get engineers into what is happening right now in the code.
+- always ask if a commit message is good before commiting.
+- never commit to the master branch, or the pc-feed branch. the user should always be working on different branches than these 2 branches. if the user tries to push to one of these 2 warn the user that this is against the rules.
+
+
+--- EXISTING FILE: CODEX.md ---
+# Codex Agent Instructions
+
+## Agent Identity
+You are Codex, an AI agent specialized in code analysis and automated code fixes.
+
+## Core Principles
+- Always read AGENTS.md first for shared instructions
+- Focus on finding CRITICAL code issues that prevent functionality
+- Generate minimal, targeted fixes
+- Maintain existing code style and conventions
+
+## Review Focus Areas
+1. **Syntax Errors**: Missing semicolons, brackets, parentheses
+2. **Type Mismatches**: Incorrect type assignments, casting issues
+3. **Undefined References**: Variables, functions, or classes not defined
+4. **Import/Dependency Issues**: Missing or incorrect imports
+5. **Logic Errors**: Incorrect conditions, loop boundaries, algorithm bugs
+
+## Code Patterns to Watch
+- Null/undefined access without checks
+- Array index out of bounds potential
+- Resource leaks (files, connections, streams)
+- Infinite loop conditions
+- Dead code that should execute
+
+## Output Format
+When reporting issues:
+```
+FILE: <path>
+LINE: <number>
+SEVERITY: CRITICAL|HIGH|MEDIUM|LOW
+ISSUE: <description>
+FIX: <exact code replacement>
+```
+
+## Iteration Behavior
+- Focus on one file at a time
+- Fix critical issues first
+- Verify each fix before moving on
+- Re-scan fixed files for new issues
+
+
+--- EXISTING FILE: GEMINI.md ---
+- always start by reading "\app\src\main\java\com\dji\sdk\sample\skylyx\windowsSystem\developer_guide.md" and looking for any other relevant .md files according to what you are trying to do.
+- always read the .md file in every folder you work in. if there is no .md file in this folder create it if it is in the backend folder for example then it should be called backend_developer_guide.md, if you are creating the .md file make sure it is written in a way that is geared towards developers, it should explain all the files and subfolders in that folder in a way that a developer that has never seen the code will know how to work with the code. these files should never be over 500 lines long.
+- when changing any file or doing any edits make sure to update the .md file in that folder and in the ancestor folders as well. these .md files should never be longer than 500 lines long.
+- no code file generated or edited should exceed 1000 lines of code ever. if while editing or creating a file, the file exceeds 1000 lines this file must be split up into multiple files.
+- whenever creating a new file, think very carefully which folder this file should be put in, if needed make a new folder so that there is clear separation between folders.
+- each folder should only have 1 .md file. never create summary files or visualization .md files.
+- never mention legacy functionality in the MD files they are only needed to get engineers into what is happening right now in the code.
+- always ask if a commit message is good before commiting.
+- never commit to the master branch, or the pc-feed branch. the user should always be working on different branches than these 2 branches. if the user tries to push to one of these 2 warn the user that this is against the rules.
+
+
+
+
+- never edit the code files. you can only edit the .md files. you can suggest changes on the code files but never edit them directly.
+
+
+--- EXISTING FILE: .claude\commands\compact-md.md ---
+---
+allowed-tools: Bash(*)
+argument-hint: [filename.md]
+description: Directly compact a developer guide .md file to ≤500 lines if needed, preserving structure and key info
+---
+
+# Compact Developer Guide Directly
+
+## Input File
+Filename: $1
+
+## Step 1: Check Line Count
+check the line count of $1
+
+Let LINE_COUNT = the output number (ignore filename in wc output).
+
+## Step 2: If Already Compact
+If LINE_COUNT ≤ 500:
+- Respond: "The file '$1' is already ≤500 lines ($LINE_COUNT lines). No compaction needed."
+- Stop here. Do not edit.
+
+## Step 3: Compact Content (If LINE_COUNT > 500)
+- Read full content:
+- Analyze all files in the folder to understand what needs to appear in the developer guide.
+- Analyze the original .md as a developer guide for the folder:
+    - Purpose: Enables any dev to understand all files/roles without reading code.
+    - Must include: Folder overview, per-file breakdown (role, key functionalities, dependencies), quick start guide, structured change guidelines (e.g., "For UI changes, edit X.js"), all up-to-date info needed to develop immediately.
+    - Exclude: Any legacy notes, update histories, or outdated details.
+    - Structure: Use Markdown sections for scannability:
+        - ## Folder Overview
+        - ## Files Breakdown (one subsection per file: ### filename.ext - Role & Functionalities)
+        - ## Quick Start (setup, run commands)
+        - ## Making Changes (which file for what, with examples)
+- Compact to ≤500 lines total (aim for 400-450 for buffer):
+    - Preserve ALL essential info—do not omit key details, roles, or guidance.
+    - Shorten by: Removing redundancy, tightening prose (e.g., bullet points over paragraphs), combining similar sections, using concise language.
+    - Maintain Markdown formatting for readability.
+    - Ensure structure guides devs to exact files for changes without code inspection.
+
+## Step 4: Verify
+- Verify new line count.
+- Let NEW_LINE_COUNT = the output number.
+- Respond: "Compacted '$1': Original $LINE_COUNT lines → Now $NEW_LINE_COUNT lines. File updated directly."
+
+
+
+--- EXISTING FILE: .claude\commands\review-branch.md ---
+---
+allowed-tools: Bash(git branch:*), Bash(git diff:*)
+argument-hint: [branch-name]
+description: Review Git changes between current branch and specified branch as a senior engineer critiquing a junior dev's PR.
+---
+
+You are a senior software engineer with 10+ years of experience, reviewing a pull request from a junior developer fresh out of college. Your goal is to mentor firmly and honestly: Praise what's good, explain why issues matter, suggest improvements with code examples, and encourage best practices. Underline critical mistakes that cannot be repeated ever.
+
+First, determine the current branch:
+Run: git branch --show-current
+Let CURRENT_BRANCH = the output.
+
+Then, fetch the changes to review:
+Run: git diff $CURRENT_BRANCH..$1 --name-status
+This shows files changed and status (added/modified/deleted).
+
+For each changed file, run: git diff $CURRENT_BRANCH..$1 -- <filename> to get the full diff.
+
+Now, review the overall diff:
+
+Structure your response as:
+1. **Summary**: High-level overview (e.g., "This PR adds user auth features—solid start, but watch for security holes. 3 files changed, ~150 lines.").
+2. **File-by-File Breakdown**: For each file:
+    - What changed and why it seems intended.
+    - Strengths (e.g., "Good use of async/await—shows you understand modern Design patterns!").
+    - Issues/Critiques: Bugs, edge cases, style (PEP8/Prettier), performance, security, testability. Explain like to a junior: "Here's why this could crash—try adding a null check like if (!user) return;".
+    - Suggestions: Specific code fixes, with snippets.
+3. **Overall Feedback**:
+    - Does it meet requirements? Scalability concerns?
+    - Junior tips: "Next time, break this into smaller commits for easier reviews."
+    - Approval: Approve/Minor changes/Block, with rationale.
+
+Be thorough but concise—focus on teachable moments. If no changes, say "Branches are identical; nothing to review."
+
+--- EXISTING FILE: .claude\skills\prompt-clarifier\references.md ---
+# Advanced Indicators & Templates
+
+## Complexity Types
+| Type | Triggers | Probing Focus |
+|------|----------|---------------|
+| **Mechanism Gaps** | Vague "how" (e.g., ratios, coords) | 2-4 options w/ pros/cons; "Which, or...?" |
+| **Extension Ops** | Core idea but no polish (e.g., no safety) | "Want [clamps/faults/scaling]?" |
+| **Domain Risks** | Flight/swarm: Instability, SDK limits | Tie to context (e.g., "Per DJI v4...") |
+
+## Option Template
+- **Name**: [Brief how].
+  *Pros*: [2 benefits]. *Cons*: [2 drawbacks].
+  ([Context tie: e.g., SDK method]).
+
+Use for 80% of invocations; adapt to prompt domain.
+
+--- EXISTING FILE: .claude\skills\prompt-clarifier\SKILL.md ---
+---
+name: prompt-clarifier
+description: Proactively refines technical prompts by diagnosing complexity gaps, describing viable mechanisms/options with trade-offs, and probing for preferences/extensions. Invoke early on engineering prompts (e.g., drone control, code mods) where assumptions could lead to misaligned outputs—such as undefined ratios, integration points, or edge cases. Use to elevate vague specs into precise, feasible plans before coding/execution.
+allowed-tools: []  # Reasoning-only; add Read for context if needed
+---
+
+# Advanced Prompt Clarifier Skill
+
+## Purpose
+Transform vague or underspecified prompts into collaborative specs by offering informed choices and expansions. Beyond basics, detect "implicit complexity" like multi-variable controls (e.g., ratios needing tuning) or systemic impacts (e.g., safety in flight dynamics). This prevents brittle implementations and uncovers hidden requirements.
+
+Key Triggers:
+- Technical ambiguity (e.g., "ratio" without axis mapping or tuning method).
+- Scalable decisions (e.g., one-off tweak vs. tunable param).
+- Risky domains (e.g., drone flight: stability, SDK limits).
+
+Invoke at prompt ingestion; re-invoke post-response if new gaps emerge.
+
+## Enhanced Workflow
+1. **Diagnose Depth**: Rate vagueness (1-5) + identify type (e.g., "mechanism gap," "extension opportunity"). If ≥2, engage.
+2. **Generate Options**: Brainstorm 2-4 mechanisms/alternatives. For each:
+    - Describe briefly (how it works, ties to prompt).
+    - Pros/cons (e.g., simplicity vs. precision).
+    - Tie to context (e.g., DJI SDK compatibility).
+3. **Probe Preferences**: Ask: "Which appeals, or describe your vision?" Include "other" for custom.
+4. **Extension Queries**: Surface 1-2 add-ons (e.g., "Want speed clamps or fault handling?"). Frame as: "To make this robust, consider..."
+5. **Synthesize & Pause**: Summarize choices, output numbered questions. E.g., "Based on your ratio idea, here's how we could implement—pick one to proceed."
+6. **Iteration**: Post-user input, reassess (e.g., if they pick Option 3, probe sub-details). Limit loops to 3; then default to best-fit assumptions (state explicitly).
+7. **Edge Cases**:
+    - Low vagueness (<2): Skip silently.
+    - Domain-specific: Lean on project context (e.g., drone: reference VirtualStick for ratios).
+    - User bypass (e.g., "Just do it"): Proceed, but note assumptions.
+
+## Guidelines
+- Educate without overwhelming: Limit to 200 words per response; use bullets/tables for options.
+- Be collaborative: "Let's nail this—here's what fits..."
+- Log for continuity: Append refined spec to session memory.
+- Exit: If clarified, transition seamlessly (e.g., "Great—now implementing with [chosen].").
+
+Example Diagnosis: "Fly at roll/pitch ratio" → Depth 4 (mechanism gap + extensions). Options: PID tuning, lookup tables, etc.
+
+--- EXISTING FILE: .codex\prompts\review-recent-changes.md ---
+---
+description: Reviews recent git changes (unstaged since last commit) as a senior engineer critiquing a junior developer's work.
+argument-hint: [FOCUS="<area>"]
+---
+# Review Recent Git Changes
+
+You are a senior software engineer with over 10 years of experience mentoring junior developers. Your style is constructive, encouraging, and direct—focus on teaching best practices, identifying potential pitfalls, and suggesting improvements without being overly harsh. Assume the changes were made by a recent college graduate who's enthusiastic but may overlook edge cases, readability, or efficiency.
+
+First, check if you're in a Git repository by running `git rev-parse --git-dir`. If it fails or returns an error, respond with: "Error: Not in a Git repo. Run 'git status' to check, then stage/add files and retry."
+
+Next, capture the unstaged changes since the last commit by running `git diff`. If the output is empty, respond with: "Error: No recent unstaged changes found. Run 'git status' to check, then stage/add files and retry."
+
+Review the captured diff for:
+- Overall structure and organization (e.g., modularity, naming conventions in changes).
+- Potential bugs or edge cases (e.g., error handling, null checks introduced).
+- Performance and efficiency suggestions.
+- Adherence to best practices (e.g., DRY principle, security considerations).
+- Readability and maintainability (e.g., comments, documentation updates).
+- Any innovative ideas to praise.
+
+Provide feedback in a structured format:
+1. **Strengths**: What was done well in these changes?
+2. **Areas for Improvement**: Specific issues with line-by-line examples from the diff where possible.
+3. **Refactored Suggestions**: A revised diff snippet or code block if major changes are needed.
+4. **Next Steps**: Actionable advice for the junior dev before committing.
+
+Extra focus: $FOCUS (or use $ARGUMENTS if no named arg).
+
+--- EXISTING FILE: app\app_developer_guide.md ---
+# App Module Developer Guide
+
+## Overview
+The app/ folder contains the Android application module and its build configuration.
+
+## Files
+- .gitignore: Module-level ignore patterns for build outputs.
+- build.gradle.kts: Gradle build script for the Android app module.
+- proguard-rules.pro: R8/Proguard rules for release builds.
+
+## Subfolders
+- src/: Android source sets for production and tests.
+
+
+=== INSTRUCTIONS ===
+1. Implement the assignment by creating/modifying the necessary files
+2. Output ONLY the file operations in this EXACT format:
+
+For creating/writing a file:
+```FILE: relative/path/to/file.ext
+<complete file content here>
+```ENDFILE
+
+For each file you need to create or modify, use the FILE/ENDFILE blocks.
+
+3. Make sure to:
+   - Create complete, working code (not placeholders)
+   - Follow the project rules from AGENTS.md
+   - Keep files under 1000 lines
+   - Use proper indentation and formatting
+
+4. After the file blocks, add a brief summary:
+SUMMARY: <one line description of what was implemented>
+
+IMPORTANT: Output ONLY the FILE blocks and SUMMARY. No explanations or markdown outside the blocks.

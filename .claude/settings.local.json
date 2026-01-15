@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(cp:*)",
+      "Bash(unzip:*)",
+      "Bash(java:*)",
+      "Bash(rm:*)",
+      "Bash(./gradlew:*)",
+      "Bash(grep:*)",
+      "Bash(sed:*)",
+      "Bash(python:*)",
+      "Bash(git checkout:*)",
+      "Bash(git clean:*)",
+      "Bash(copy drone_feed_server.py drone_feed_server_legacy.py)",
+      "Bash(timeout:*)",
+      "WebSearch",
+      "WebFetch(domain:sdk-forum.dji.net)",
+      "Bash(adb logcat:*)",
+      "Bash(find:*)",
+      "Bash(copy:*)",
+      "Bash(gh pr list:*)",
+      "Bash(powershell -Command \"Get-Content start_drone_server.bat | Select-String -Pattern ''if %[A-Z_]+%'' | Where-Object { $_Line -notmatch ''ERRORLEVEL|EXIT_CODE|~dp0'' }\")",
+      "Bash(cat:*)",
+      "Bash(cmd.exe /c \"echo @echo off > test_syntax.bat && echo setlocal ENABLEDELAYEDEXPANSION >> test_syntax.bat && echo set CPU_ONLY=0 >> test_syntax.bat && echo if !CPU_ONLY!==0 echo Works >> test_syntax.bat && test_syntax.bat && del test_syntax.bat\")",
+      "Bash(if exist \"skylyx_requirements_base.txt\" type skylyx_requirements_base.txt)",
+      "Bash(dir skylyx_requirements_base.txt 2)",
+      "Bash(nul)",
+      "Bash(C:UsersshlobAppDataLocalTempskylyx_drone_venvScriptspython.exe check_cuda.py)",
+      "Bash(\"/c/Users/shlob/AppData/Local/Temp/skylyx_drone_venv/Scripts/python.exe\" check_cuda.py)",
+      "Bash(tasklist:*)",
+      "Bash(dir:*)",
+      "SlashCommand(/compact-md app/src/main/java/com/dji/sdk/sample/skylyx/windowsSystem/python_server/core/core_python_server_developer_guide.md)",
+      "Bash(powershell -Command \"Get-Content start_drone_server.bat | Select-String -Pattern ''VENV_DIR|VENV_PYTHON|VENV_PIP|REQUIREMENTS_FILE|~dp0'' | Select-Object -First 20\")",
+      "Bash(git fetch:*)",
+      "Bash(git merge:*)",
+      "Bash(ls:*)",
+      "Bash(wc:*)"
+    ]
+  },
+  "outputStyle": "default"
+}

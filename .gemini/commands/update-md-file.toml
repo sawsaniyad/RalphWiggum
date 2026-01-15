@@ -1,0 +1,11 @@
+description = "Updates the developer guide in the folder Usage: /update-md-file [file name]"
+
+prompt = """
+Locate the file mentioned it should be xxx_developer_guide.md. after locating read the file and all the files and folders in the same folder as the file located.
+after doing so make sure that the .md developer guide is completely up to date. the point of these files is to only give up to date information about the folders and files in the same folder as the file.
+the information should be up to date and current. (the files should not contain any legacy functionality). the files should be targeted at any new developer that wants to understand the context of the folder without needing to read the code.
+the file should be targeted at an advanced developer that has never seeen the code.
+these files should save developers time and energy trying to locate the file or folder they are looging for by providing any information needed that a developer might need when wanting to understand the code, the structure, the methodology and where everything is located.
+a developer should be able to look at this file and immeadately understand where he needs to go and what he needs to read to find the feature or file he is looking for and get right to it without having to read all the files to understand how they work together
+all developer guides .md files may never pass 500 lines
+"""
